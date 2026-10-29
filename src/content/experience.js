@@ -6,7 +6,5 @@ export const experience = [
   { organisation: 'CMKL University', role: 'Event Coordinator', dates: 'Aug 2023 – Jan 2024', summary: 'Planned student activities throughout the academic year and supported activity preparation.', order: 4 },
   { organisation: 'CMKL University · X-cellent Camp', role: 'Volunteer Instructor', dates: 'Oct 2023', summary: 'Planned and facilitated interactive learning sessions on algorithmic thinking.', order: 5 },
   { organisation: 'Teacher Su International School', role: 'Software Tester', dates: 'Dec 2022 – Mar 2023', summary: 'Simulated user behaviour to identify bugs and UI/UX improvements, then evaluated usability and design alignment.', order: 6 },
-  { organisation: 'Teacher Su International School', role: 'Academic Coordinator', dates: 'Aug 2021 – Jul 2023', summary: 'Managed language-class schedules, coordinated across departments, supervised assistants, and communicated student updates to parents.', order: 7 },
-  { organisation: 'Teacher Su International School', role: 'Assistant Teacher', dates: 'Aug 2020 – Jul 2023', summary: 'Supported classroom activities, lesson delivery, and student supervision for language classes.', order: 8 },
-  { organisation: 'IMReading Club', role: 'Data Assistant', dates: 'Jan 2021 – Feb 2021', summary: 'Recorded reading activity and created visualizations showing member progress and participation.', order: 9 }
+  { organisation: 'Teacher Su International School', role: 'Academic Coordinator & Assistant Teacher', dates: 'Aug 2020 – Jul 2023', summary: 'Scheduled and managed language classes, coordinated across departments, supervised assistants, and supported lesson delivery.', order: 7 }
 ];

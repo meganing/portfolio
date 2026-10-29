@@ -32,7 +32,7 @@ function render() {
 
     <main id="main-content">
       <section id="intro" class="section intro" data-section="intro" aria-labelledby="intro-title">
-        <div class="intro-copy"><p class="eyebrow">Applied AI · game dev · robotics</p><h1 id="intro-title">I turn ambiguous problems into useful, <em>human-centred AI products.</em></h1><p class="lede">${profile.supporting}</p><div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">→</span></a>${externalLink(profile.githubUrl, 'GitHub')}${externalLink(profile.linkedinUrl, 'LinkedIn')}</div></div>
+        <div class="intro-copy"><p class="eyebrow">Applied AI · game dev · robotics</p><h1 id="intro-title">I build accessible, interactive tech with <em>AI and games.</em></h1><p class="lede">${profile.supporting}</p><div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">→</span></a>${externalLink(profile.githubUrl, 'GitHub')}${externalLink(profile.linkedinUrl, 'LinkedIn')}</div></div>
         <figure class="hero-art"><img src="public/assets/editorial/hero-cat.png" alt="A simple editorial illustration of a white cat holding a notebook about ideas, agents, people and robots" width="620" height="540"><figcaption><strong>${profile.name}</strong><span>${profile.role}</span></figcaption></figure>
       </section>
 

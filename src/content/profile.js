@@ -3,7 +3,7 @@ export const profile = {
   name: 'Thiri Htet Thwe',
   shortName: 'Thiri',
   role: 'AI & Computer Engineering Student',
-  hero: 'I turn ambiguous problems into useful, human-centred AI products.',
+  hero: 'I build accessible, interactive tech with AI and games.',
   supporting: 'AI & Computer Engineering student exploring applied AI, game development, robotics and interactive systems.',
   location: 'Bangkok, Thailand',
   email: 'shuaixue.thiri@gmail.com',

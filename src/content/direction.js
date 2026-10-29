@@ -1,11 +1,9 @@
 export const direction = {
   title: 'Current Direction',
-  subtitle: 'My interests do not sit in one box. I’m looking for roles where technical depth meets useful, human-centred products.',
-  destination: 'Applied AI & Product Engineering',
+  subtitle: 'Looking for AI and game development internships. Graduating May 2027.',
+  destination: 'AI, Game Dev & Robotics',
   bullets: [
-    'Open to internships, co-op and entry-level opportunities.',
-    'Interested in applied AI, game development, interactive systems and robotics.',
-    'Expected graduation: May 2027.'
+    'Open to internships, co-op and entry-level roles in applied AI, game development and robotics.'
   ],
   compassLabels: ['Intelligent agents', 'Applied AI', 'Game development', 'Robotics', 'Interactive systems', 'Automation']
 };
