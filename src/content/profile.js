@@ -4,7 +4,7 @@ export const profile = {
   shortName: 'Thiri',
   role: 'AI & Computer Engineering Student',
   hero: 'I turn ambiguous problems into useful, human-centred AI products.',
-  supporting: 'AI & Computer Engineering student exploring applied AI, intelligent agents, automation and interactive systems.',
+  supporting: 'AI & Computer Engineering student exploring applied AI, game development, robotics and interactive systems.',
   location: 'Bangkok, Thailand',
   email: 'shuaixue.thiri@gmail.com',
   githubUrl: 'https://github.com/meganing',

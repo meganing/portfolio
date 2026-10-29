@@ -16,31 +16,38 @@ export const projects = [
     poster: 'public/assets/harmony.webp', posterAlt: 'Harmony Vision AR guitar training project poster', posterUrl: 'https://site.cmkl.ac.th/event/aice-undergraduate-project-showcase-spring-2024', githubUrl: '', demoUrl: '', tone: 'lime', order: 2
   },
   {
+    title: 'My Happy Thai Neighborhood',
+    summary: 'An interactive webtoon-based game that teaches scam awareness through Thai neighborhood stories.',
+    contribution: 'Created the narrative and game design, then built a Unity prototype including the Pakorn episode and AI-generated visual content.',
+    technologies: ['Game Dev', 'Unity', 'Narrative Design'],
+    poster: '', posterAlt: '', posterUrl: '', githubUrl: '', demoUrl: 'https://lab404.mystrikingly.com/blog/showcasing-my-happy-thai-neighbourhood-at-cmkl', tone: 'yellow', order: 3
+  },
+  {
     title: 'Obscura',
     summary: 'A full-stack data-anonymization tool for protecting personally identifiable information before files are shared.',
     contribution: 'Created the tool with a teammate to detect personally identifiable information and support masking or hashing before exporting anonymized files.',
     technologies: ['Full Stack', 'Privacy', 'Data'],
-    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Obscura_ver3', demoUrl: '', tone: 'ink', order: 3
+    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Obscura_ver3', demoUrl: '', tone: 'ink', order: 4
   },
   {
     title: 'Biographical Agents',
     summary: 'A conversational-AI research project focused on building and evaluating a personality-consistent agent.',
     contribution: 'Implemented Qwen2.5-7B LoRA/QLoRA fine-tuning and Gemini-assisted evaluation/DPO workflows; measured improvements across two 10-prompt experiments.',
     technologies: ['LLMs', 'LoRA', 'Evaluation'],
-    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Conversational-AI-Biographical-Agents', demoUrl: '', tone: 'purple', order: 4
+    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Conversational-AI-Biographical-Agents', demoUrl: '', tone: 'purple', order: 5
   },
   {
     title: 'Scam Detection Assistant',
     summary: 'An interpretable SMS scam classifier built with BERT.',
     contribution: 'Independently built the classifier with confidence scores and attention visualization for more interpretable predictions.',
     technologies: ['BERT', 'NLP', 'Explainability'],
-    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Scam-Detection-Assistant-using-BERT', demoUrl: '', tone: 'coral', order: 5
+    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Scam-Detection-Assistant-using-BERT', demoUrl: '', tone: 'coral', order: 6
   },
   {
     title: 'Personal Study Guide',
     summary: 'A Canvas-connected AI workflow for creating structured, personalized learning materials.',
     contribution: 'Actively use and develop study, assignment, and solver modes that generate materials around the learner’s current work.',
     technologies: ['AI Workflow', 'Canvas', 'Learning'],
-    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Personal-Study-Guide', demoUrl: '', tone: 'yellow', order: 6
+    poster: '', posterAlt: '', posterUrl: '', githubUrl: 'https://github.com/meganing/Personal-Study-Guide', demoUrl: '', tone: 'yellow', order: 7
   }
 ];
