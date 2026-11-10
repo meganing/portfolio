@@ -23,7 +23,7 @@ function render() {
   document.querySelector('#app').innerHTML = `
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
-      <a class="brand" href="#intro" aria-label="Back to top"><span class="brand-dot" aria-hidden="true"></span><strong>${profile.shortName}</strong></a>
+      <a class="brand" href="#intro" aria-label="Back to top"><img class="brand-mascot" src="public/assets/editorial/heart-clover-mascot.png" alt="" width="44" height="44" aria-hidden="true"><strong>${profile.shortName}</strong></a>
       <nav class="desktop-nav" aria-label="Primary navigation"><a href="#work">Work</a><a href="#strengths">Strengths</a><a href="#journey">Journey</a><a href="#direction">Direction</a><a href="#contact">Contact</a></nav>
       <span class="availability"><span aria-hidden="true"></span>${profile.location.replace(', Thailand', '')} · open to opportunities</span>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
