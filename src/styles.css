@@ -72,6 +72,8 @@ h1 em, h2 em { color: var(--petrol); font-style: normal; }
 .project-card[data-position='-1'] .project-copy, .project-card[data-position='1'] .project-copy { display: none; }
 .poster-trigger { display: block; width: 100%; height: 385px; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
 .poster-trigger img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.poster-trigger--contain { background: #fff; }
+.poster-trigger--contain img { object-fit: contain; object-position: center; padding: 12px; }
 .project-card--text { grid-template-columns: 1fr; padding: 55px; color: var(--ink); background: #ddd5fb; }
 .project-card--ink { color: var(--paper); background: #14452c; }
 .project-card--purple { background: #ddd5fb; }
@@ -256,3 +258,6 @@ h1 em, h2 em { color: var(--petrol); font-style: normal; }
   .scroll-cat { display: none; }
   .career-pointer { transform: rotate(42deg); }
 }
+/* Dark (ink) cards with an image keep their copy readable. */
+.project-card--ink:not(.project-card--text) .project-meta, .project-card--ink:not(.project-card--text) .project-copy > p { color: rgba(255, 255, 255, .86) !important; }
+.project-card--ink:not(.project-card--text) .contribution { border-top-color: rgba(255, 255, 255, .28); }

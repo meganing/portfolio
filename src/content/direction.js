@@ -1,6 +1,6 @@
 export const direction = {
   title: 'Current Direction',
-  subtitle: 'Looking for AI and game development internships. Graduating May 2027.',
+  subtitle: 'Looking for internships in applied AI, game development and robotics. Graduating May 2027.',
   destination: 'AI, Game Dev & Robotics',
   bullets: [
     'Open to internships, co-op and entry-level roles in applied AI, game development and robotics.'

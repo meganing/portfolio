@@ -1,7 +1,7 @@
 // Reverse chronological order follows the convention recruiters expect.
 export const experience = [
   { organisation: 'CMKL University', role: 'Research Assistant', dates: 'Aug 2026 – Present', summary: 'Build human-gated automation tools for redesigning websites with new design systems, Figma templates, and Astro projects; research ways to improve AI-generated web design and support responsible AI adoption.', order: 1 },
-  { organisation: 'Raina Robotech', role: 'Intern', dates: 'Sep 2026 – Nov 2026', summary: 'Built a ROS 2 multimodal pipeline using camera, 2D LiDAR, and IMU data, turning mulberry-field recordings into an AI-ready dataset with annotation and a detection baseline.', order: 2 },
+  { organisation: 'Raina Robotech', role: 'Intern', dates: 'Sep 2026 – Nov 2026', summary: 'Built a ROS 2 (Humble) data-collection pipeline that records synchronized camera, 2D LiDAR, and IMU data from an agricultural robot, and ran recording sessions in a mulberry field toward an AI-ready perception dataset.', order: 2 },
   { organisation: 'Self-employed', role: 'Freelance Language Teacher', dates: 'May 2022 – Present', summary: 'Design and deliver English and Chinese lessons around each student’s proficiency and learning goals.', order: 3 },
   { organisation: 'CMKL University', role: 'Project Producer Intern', dates: 'Jan 2024 – May 2026', summary: 'Coordinated faculty-led projects under Professor Lorenzo, including timelines, tasks, research, and funding submissions.', order: 4 },
   { organisation: 'CMKL University · AICE WARP Camp', role: 'Teaching Assistant', dates: 'Jul 2024', summary: 'Assisted classroom activities, answered student questions, and clarified technical concepts.', order: 5 },
