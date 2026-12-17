@@ -17,11 +17,11 @@ export const projects = [
     poster: 'public/assets/projects/webxr-spot-the-difference.webp', posterAlt: 'Screenshot of the game lobby: Room A and Room B side by side with the Find 5 differences rules board', posterLabel: 'View screenshot', posterFit: 'contain', posterUrl: '', githubUrl: 'https://github.com/meganing/hcd545-lab1', demoUrl: 'https://meganing.github.io/hcd545-webxr/a1/', tone: 'purple', order: 2
   },
   {
-    title: 'Forest VR Game',
-    summary: 'A team VR game in 3D pixel art, set in a forest at sunset, where players find their way around the map and fight monsters. Built by a team of three.',
-    contribution: '',
-    technologies: ['VR', 'Game Dev', 'Team project'],
-    poster: '', posterAlt: '', posterUrl: '', githubUrl: '', demoUrl: '', tone: 'coral', order: 3
+    title: 'Lights Out',
+    summary: 'A Meta Quest 3 horror escape room built in Unity by a team of three. In a pitch-dark room with a failing flashlight, players find three fuses, pull the breaker, then find the door code and type it on the keypad to escape. Works with controllers or bare hands.',
+    contribution: 'Built the 3D UI and onboarding: a wrist menu that opens when you turn your palm up, the start-panel tutorial, automatic hints, comfort settings and a hand-tracking-lost message. Also built the test tools, playtested with the team and wrote the submission documents.',
+    technologies: ['Unity', 'Meta Quest 3', 'XR Interaction Toolkit', 'Team project'],
+    poster: 'public/assets/projects/lights-out-vr.webp', posterAlt: 'Headset capture from Lights Out: the start panel tutorial, a fuse counter and a keypad, lit by a flashlight held in a tracked hand', posterLabel: 'View screenshot', posterFit: 'contain', posterUrl: '', githubUrl: 'https://github.com/graceshinnthantkhin/HCD545_SpatialGame', demoUrl: '', tone: 'coral', order: 3
   },
   {
     title: 'Harmony Vision',
